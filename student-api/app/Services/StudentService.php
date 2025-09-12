@@ -11,7 +11,7 @@ class StudentService
         return Student::all();
     }
 
-    public function createStudent(array $data)
+    public function createStudent($data)
     {
         return Student::create($data);
     }
@@ -21,7 +21,7 @@ class StudentService
         return Student::find($id);
     }
 
-    public function updateStudent($id, array $data)
+    public function updateStudent($id, $data)
     {
         $student = Student::find($id);
         if ($student) {
